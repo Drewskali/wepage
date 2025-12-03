@@ -1,0 +1,65 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Simple Stay — Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <div class="bar">
+      <div class="brand">Simple Stay</div>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <form class="search" action="#" role="search">
+        <label for="q" class="visually-hidden">Search site</label>
+        <input id="q" type="search" name="q" placeholder="Search">
+      </form>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-label="Scenic property image"><!-- background image --></section>
+    <h1>Welcome</h1>
+    <section aria-labelledby="video-title">
+  <h2 id="video-title">Tour Simple Stay</h2>
+
+  <video id="tourVideo" controls poster="assets/gallery1.jpg" width="600">
+      <source src="media/tour.mp4" type="video/mp4">
+      <source src="media/tour.webm" type="video/webm">
+      <track src="media/captions.vtt" kind="captions" srclang="en" label="English">
+      <p>Your browser doesn't support HTML5 video. Download it 
+        <a href="media/tour.mp4">here</a>.
+      </p>
+  </video>
+
+  <div class="video-controls">
+      <button id="playBtn">Play Video</button>
+      <button id="pauseBtn">Pause Video</button>
+  </div>
+</section>
+    <p id="tagline">We are the best hotel you will EVER book.</p>
+    <article>
+      <h2>What to expect</h2>
+      <p>Clean rooms, friendly staff, and straightforward rates. Browse our <a href="rooms.html">rooms</a> to see options and amenities.</p>
+      <p>Prefer photos? Visit the <a href="gallery.html">gallery</a> for a quick look before you book.</p>
+    </article>
+  </main>
+
+  <footer>
+    &copy; Andrew miller, all rights reserved.
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>

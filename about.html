@@ -1,0 +1,80 @@
+<!-- about.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Simple Stay — About</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <div class="bar">
+      <div class="brand">Simple Stay</div>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <form class="search" action="#" role="search">
+        <label for="q" class="visually-hidden">Search site</label>
+        <input id="q" type="search" name="q" placeholder="Search">
+      </form>
+    </div>
+  </header>
+
+  <main id="content">
+    <h1>About Simple Stay</h1>
+    <section>
+      <img class="float-left" src="assets/room1.jpg" alt="Quiet guest room with natural light">
+      <p>We started with one idea: Be the best.</p>
+      <p>We operate with this mentality and thats how we have knocked out all of our local competion. When you arrive you will be greeted by a team of workers who will park your car carry your bags and bring you food during lunch hours.</p>
+      <p>Want to see if you qualify for an extra night? You can find out by filling out our <a href="https://randomcolour.com/" target="_blank" rel="noopener">survey</a>. </p>
+      <div class="clear"></div>
+    </section>
+
+    <section aria-labelledby="amenities">
+      <h2 id="amenities">Amenities</h2>
+      <ul>
+        <li>Complimentary Wi‑Fi</li>
+        <li>Fresh linens and daily housekeeping</li>
+        <li>24/7 coffee &amp; tea station</li>
+        <li>On‑site parking</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="checkin-steps">
+      <h2 id="checkin-steps">How to Check In</h2>
+      <!-- ordered list -->
+      <ol>
+        <li>Park in the guest lot and bring your ID.</li>
+        <li>Visit the front desk to receive your key.</li>
+        <li>Review your stay details and sign the form.</li>
+        <li>Enjoy your room—text us if you need anything.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="audio-title">
+  <h2 id="audio-title">Relaxing Lobby Ambience</h2>
+  <audio controls>
+    <source src="media/lobby.mp3" type="audio/mpeg">
+    <source src="media/lobby.ogg" type="audio/ogg">
+    Your browser does not support audio. 
+    <a href="media/lobby.mp3">Download audio</a>.
+  </audio>
+</section>
+  </main>
+
+  <footer>
+    &copy; Andrew Miller. All rights reserved.
+  </footer>
+
+
+</body>
+<script src="script.js"></script>
+</html>

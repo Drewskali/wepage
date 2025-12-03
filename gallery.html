@@ -1,0 +1,46 @@
+<!-- gallery.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Simple Stay — Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <div class="bar">
+      <div class="brand">Simple Stay</div>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <form class="search" action="#" role="search">
+        <label for="q" class="visually-hidden">Search site</label>
+        <input id="q" type="search" name="q" placeholder="Search">
+      </form>
+    </div>
+  </header>
+
+  <main id="content">
+    <h1>Gallery</h1>
+    <section class="gallery" aria-label="Property photos">
+      <img src="assets/gallery1.jpg" alt="Exterior of the property at sunset">
+      <img src="assets/room2.jpg" alt="Cozy twin-bed room with warm lighting">
+      <img src="assets/room1.jpg" alt="Queen room with window view">
+    </section>
+  </main>
+
+  <footer>
+    &copy; Andrew Miller. All rights reserved.
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>

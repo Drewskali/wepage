@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Simple Stay — Rooms</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header>
+    <div class="bar">
+      <div class="brand">Simple Stay</div>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html" aria-current="page">Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="search" action="#" role="search">
+        <label for="q" class="visually-hidden">Search site</label>
+        <input id="q" name="q" type="search" placeholder="Search">
+      </form>
+    </div>
+  </header>
+
+  <main id="content">
+    <h1>Rooms & Rates</h1>
+
+    <table>
+      <caption>Room Types & Rates</caption>
+      <thead>
+        <tr>
+          <th colspan="4" scope="col">Room Types & Rates</th>
+        </tr>
+        <tr>
+          <th scope="col">Room</th>
+          <th scope="col">Beds</th>
+          <th scope="col">Max Guests</th>
+          <th scope="col">Rate</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Standard</th>
+          <td>1 Queen</td>
+          <td>2</td>
+          <td>$89</td>
+        </tr>
+        <tr>
+          <th scope="row">Deluxe</th>
+          <td>1 King</td>
+          <td>2</td>
+          <td>$109</td>
+        </tr>
+        <tr>
+          <th scope="row" rowspan="2">Family</th>
+          <td>2 Queens</td>
+          <td>4</td>
+          <td>$129</td>
+        </tr>
+        <tr>
+          <td>2 Queens + Sofa</td>
+          <td>5</td>
+          <td>$149</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="4">All rates subject to change; taxes may apply.</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <article class="card">
+      <div class="badge"><span class="visually-hidden">New</span></div>
+      <h2>Deluxe King</h2>
+      <p>
+        Spacious room with desk and blackout curtains. Complimentary coffee and late checkout upon request.
+      </p>
+    </article>
+
+    <p><a href="#content">Back to top</a></p>
+  </main>
+
+  <footer>
+    &copy; Andrew Miller. All rights reserved.
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>

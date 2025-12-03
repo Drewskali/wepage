@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Simple Stay — Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Fonts & Styles -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header>
+    <div class="bar">
+      <div class="brand">Simple Stay</div>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="search" action="#" role="search">
+        <label for="q" class="visually-hidden">Search site</label>
+        <input id="q" type="search" name="q" placeholder="Search">
+      </form>
+    </div>
+  </header>
+
+  <main id="content">
+    <h1>Contact Us</h1>
+
+    <!-- contact form -->
+    <form action="#" method="post">
+      <!-- Text fields -->
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+      </div>
+
+      <!-- Drop-down menu -->
+      <div class="field">
+        <label for="topic">What can we help with?</label>
+        <select id="topic" name="topic" required>
+          <option value="">Please choose…</option>
+          <option value="reservation">Reservation question</option>
+          <option value="group">Group/Events inquiry</option>
+          <option value="billing">Billing or receipt</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <!-- Radio buttons -->
+      <fieldset class="field">
+        <legend>Preferred contact method</legend>
+        <label><input type="radio" name="contact_pref" value="email" required> Email</label>
+        <label><input type="radio" name="contact_pref" value="phone"> Phone</label>
+      </fieldset>
+
+      <!-- Checkboxes -->
+      <fieldset class="field">
+        <legend>Extras (optional)</legend>
+        <label><input type="checkbox" name="extras[]" value="late-checkout"> Late checkout request</label>
+        <label><input type="checkbox" name="extras[]" value="ground-floor"> Ground floor room</label>
+        <label><input type="checkbox" name="extras[]" value="newsletter"> Subscribe to newsletter</label>
+      </fieldset>
+
+      <!-- Message -->
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit">Send</button>
+    </form>
+  </main>
+
+  <footer>
+    &copy; Andrew Miller. All rights reserved.
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>
